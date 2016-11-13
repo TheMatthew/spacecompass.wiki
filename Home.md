@@ -1,4 +1,4 @@
-Welcome to the spacecompass wiki!
+Welcome to the Spacecompass wiki!
 
 The goal of this project is to better help find performance opportunities in Trace-Event based traces.
 
